@@ -67,7 +67,7 @@
     <div class="mobile-header">
       <div class="mobile-top-row">
         <a href="tel:+13302627136" @click="trackPhoneClick('mobileHeader')" class="mobile-phone">
-          Phone
+          330-262-7136
         </a>
 
         <RouterLink to="/" class="mobile-logo-link">
